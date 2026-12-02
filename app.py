@@ -5,6 +5,11 @@ from flask import Flask, render_template, Response
 
 
 # import camera driver
+print(os.environ.get('CAMERA'))
+
+# powershell: $env:CAMERA = "opencv"
+# cmd: set CAMERA=opencv
+
 if os.environ.get('CAMERA'):
     Camera = import_module('camera_' + os.environ['CAMERA']).Camera
 else:

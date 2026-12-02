@@ -7,7 +7,7 @@ from base_camera import BaseCamera
 class Camera(BaseCamera):
     @staticmethod
     def frames():
-        with picamera2.PiCamera2() as camera:
+        with picamera2.Picamera2() as camera:
             # let camera warm up
             time.sleep(2)
 
